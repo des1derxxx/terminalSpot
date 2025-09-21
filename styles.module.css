@@ -1,0 +1,13 @@
+.input {
+  transition: none;
+  background-color: rgb(39, 37, 37);
+  color: white;
+  border-color: white;
+  font-weight: 600;
+  &:focus-within {
+    outline: 2px solid var(--mantine-color-green-filled);
+    border-color: transparent;
+  }
+}
+
+3
